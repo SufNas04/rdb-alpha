@@ -325,3 +325,5 @@ __vsc_prompt_cmd_original
 rm courses_test.csv
 __vsc_prompt_cmd_original
 ls --color=auto
+--help
+pg_dump --help
