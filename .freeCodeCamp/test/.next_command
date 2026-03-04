@@ -312,3 +312,4 @@ sudo service postgresql start
 psql --username=freecodecamp --dbname=postgres
 cp students.csv student_test.csv
 cp students.csv students_test.csv
+rm student_test.csv
