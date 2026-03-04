@@ -327,3 +327,6 @@ __vsc_prompt_cmd_original
 ls --color=auto
 --help
 pg_dump --help
+./insert_data.sh
+./insert_data.sh
+pg_dump --clean --create --inserts --username=freecodecamp students > students.sql
