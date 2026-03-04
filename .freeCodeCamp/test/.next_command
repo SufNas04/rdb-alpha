@@ -321,3 +321,5 @@ rm student_test.csv
 ls --color=auto
 rm student_test.csv
 rm students_test.csv
+__vsc_prompt_cmd_original
+rm courses_test.csv
